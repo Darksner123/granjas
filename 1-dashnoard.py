@@ -5,7 +5,7 @@ import plotly.express as px
 # -----------------------
 # Carregar dados
 # -----------------------
-df = pd.read_csv("dados/lote_frango.csv")
+df = pd.read_csv("lote_frango.csv")
 
 # -----------------------
 # Configuração da página
@@ -66,4 +66,5 @@ st.subheader("Estatísticas Rápidas")
 col1, col2, col3 = st.columns(3)
 col1.metric("Peso Máximo", f"{df_filtrado['Peso_Medio_kg'].max():.2f} kg")
 col2.metric("Peso Médio", f"{df_filtrado['Peso_Medio_kg'].mean():.2f} kg")
+
 col3.metric("Peso Mínimo", f"{df_filtrado['Peso_Medio_kg'].min():.2f} kg")
